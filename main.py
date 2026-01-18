@@ -4,6 +4,7 @@ import numpy as np
 import altair as alt
 import plotly.express as px
 from scipy.stats import pearsonr
+import ml_app
 
 st.set_page_config(
     page_title="My App Streamlit EAFC26",
@@ -460,7 +461,7 @@ def main():
     st.sidebar.title("Navigation")
     selected_option = st.sidebar.radio(
         "Select Option",
-        ("OPTION 1", "OPTION 2", "OPTION 3", "OPTION 4", "OPTION 5")
+        ("OPTION 1", "OPTION 2", "OPTION 3", "OPTION 4", "OPTION 5", "OPTION 6: Machine Learning")
     )
 
     data_df = load_data(FILE_NAME)
@@ -478,6 +479,8 @@ def main():
         option_4(data_df)
     elif selected_option == "OPTION 5":
         option_5(data_df)
+    elif selected_option == "OPTION 6: Machine Learning":
+        ml_app.run_ml_app(data_df)
 
 
 if __name__ == "__main__":
