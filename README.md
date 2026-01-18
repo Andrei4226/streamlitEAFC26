@@ -52,3 +52,26 @@ streamlit run main.py
   Statistical computations and analytical methods.
 - **Pearson correlation coefficients**
 - **Outlier detection** using the **1.5 × IQR method**
+
+## 🤖 ML Training & Evaluation
+
+The application now includes a dedicated Machine Learning module that allows users to train, evaluate, and compare multiple ML models directly from the UI.
+
+### Key Capabilities
+- Select target variable and input features dynamically
+- Automatic detection of **Regression** vs **Classification** problems
+- Configurable train/test split and random state
+- End-to-end preprocessing using **scikit-learn Pipelines**:
+  - **Numeric:** imputation & scaling
+  - **Categorical:** imputation & one-hot encoding
+- Train and compare multiple models on the same pipeline:
+  - **Regression:** Linear, Ridge, Lasso, Random Forest, SVR, Gradient Boosting
+  - **Classification:** Random Forest, SVC, KNN, Gradient Boosting
+- Interactive model comparison table with automatic highlighting of the best model
+- Visual evaluation:
+  - **Regression:** Actual vs Predicted plots
+  - **Classification:** Confusion Matrix
+
+### 🧪 Evaluation Metrics
+- **Regression:** MAE, MSE, RMSE, R²
+- **Classification:** Accuracy, Precision, Recall, F1, ROC-AUC
